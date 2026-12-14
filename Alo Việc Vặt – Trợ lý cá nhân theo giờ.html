@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>Alo Việc Vặt – Trợ lý cá nhân theo giờ</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#fffaf3;--sf:#fff;--tx:#2a2118;--mu:#7a6a5a;--pr:#e8590c;--pr2:#fff0e6;--bd:#f0e2d2;--ok:#2f9e44;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#1b1511;--sf:#262019;--tx:#f4ebe0;--mu:#b7a794;--pr:#ff8a4c;--pr2:#3a2a1e;--bd:#3b3128;--ok:#69db7c}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.w{max-width:1040px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--bd)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:58px;gap:10px}
+.logo{font-weight:800;color:var(--pr);font-size:19px}nav{display:flex;gap:16px;align-items:center;font-size:14px}nav a{color:var(--tx);text-decoration:none}
+@media(max-width:700px){nav a.h{display:none}}
+.btn{background:var(--pr);color:#fff;border:0;border-radius:10px;padding:10px 18px;font:600 15px inherit;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.o{background:transparent;color:var(--pr);border:1.5px solid var(--pr)}.btn.s{padding:5px 10px;font-size:13px}
+.hero{padding:60px 0 40px;text-align:center}.hero h1{font-size:clamp(30px,6vw,52px);line-height:1.15;margin:0 0 14px}.hero h1 span{color:var(--pr)}
+.hero p{color:var(--mu);max-width:620px;margin:0 auto 24px;font-size:18px}
+section{padding:42px 0}h2{font-size:28px;margin:0 0 6px}.sub{color:var(--mu);margin:0 0 24px}
+.g{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.c{background:var(--sf);border:1px solid var(--bd);border-radius:14px;padding:18px}.c h3{margin:6px 0}.c ul{padding-left:18px;margin:8px 0;color:var(--mu);font-size:14px}
+.ic{font-size:30px}.pr{color:var(--pr);font-weight:700}.tag{background:var(--pr2);color:var(--pr);border-radius:20px;padding:2px 10px;font-size:12px;font-weight:600}
+.c.hl{border:2px solid var(--pr)}.big{font-size:26px;font-weight:800;color:var(--pr)}
+.st{counter-reset:s}.st .c::before{counter-increment:s;content:counter(s);background:var(--pr);color:#fff;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-weight:700}
+form{display:grid;gap:12px;grid-template-columns:1fr 1fr}form .f{grid-column:1/-1}
+@media(max-width:600px){form{grid-template-columns:1fr}}
+label{font-size:13px;font-weight:600;display:grid;gap:4px}
+input,select,textarea{font:inherit;padding:10px;border:1px solid var(--bd);border-radius:9px;background:var(--bg);color:var(--tx);width:100%}
+.est{background:var(--pr2);border-radius:10px;padding:12px;font-weight:600}
+.msg{padding:12px;border-radius:10px;background:var(--pr2);margin-top:12px;display:none}
+footer{border-top:1px solid var(--bd);padding:28px 0;color:var(--mu);font-size:14px;text-align:center}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--bd);vertical-align:top}th{color:var(--mu);font-size:12px;text-transform:uppercase}
+.bar{display:flex;height:26px;border-radius:8px;overflow:hidden;margin:10px 0}.bar i{display:block}
+.lg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--mu)}.lg b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px}
+#adm{display:none;background:var(--sf);border-top:4px solid var(--pr)}
+.tabs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}.tabs .btn{background:var(--pr2);color:var(--pr)}.tabs .btn.on{background:var(--pr);color:#fff}
+.stat{font-size:28px;font-weight:800}.mu{color:var(--mu);font-size:13px}
+</style></head><body>
+<header><div class="w"><div class="logo">📞 Alo Việc Vặt</div><nav><a class="h" href="#dv">Dịch vụ</a><a class="h" href="#goi">Gói thành viên</a><a class="h" href="#tin">Tin cậy</a><a id="admLink" href="#admin" style="display:none">🔐 Quản trị</a><a class="btn s" href="#dat">Đặt dịch vụ</a></nav></div></header>
+
+<div class="hero"><div class="w"><span class="tag">Dịch vụ trợ lý cá nhân theo giờ • Thành phố Huế</span>
+<h1>Bạn bận việc lớn,<br><span>để Alo lo việc nhỏ!</span></h1>
+<p>Xếp hàng, mua hộ, nhận gửi bưu phẩm, hỗ trợ tại nhà – do cộng tác viên sinh viên đã xác minh danh tính thực hiện, bàn giao rõ ràng.</p>
+<a class="btn" href="#dat">Đặt lịch ngay</a> <a class="btn o" href="#dv">Xem bảng giá</a></div></div>
+
+<section id="dv"><div class="w"><h2>4 nhóm dịch vụ</h2><p class="sub">Giá đề xuất. Chi phí hàng hóa, lệ phí và vận chuyển phát sinh do khách thanh toán riêng.</p>
+<div class="g">
+<div class="c"><div class="ic">📋</div><h3>Alo Hỗ Trợ</h3><div class="pr">60.000–100.000đ/giờ</div><ul><li>Xếp hàng lấy số, nộp hồ sơ hợp lệ</li><li>Gửi, nhận giấy tờ</li><li>Chuẩn bị hồ sơ, biểu mẫu</li></ul></div>
+<div class="c"><div class="ic">🎁</div><h3>Alo Mua Sắm</h3><div class="pr">30.000–80.000đ/lượt</div><ul><li>Mua thực phẩm, đồ dùng</li><li>Chọn và gói quà tặng</li><li>Mua theo danh sách</li></ul></div>
+<div class="c"><div class="ic">📦</div><h3>Alo Giao Nhận</h3><div class="pr">25.000–60.000đ/lượt</div><ul><li>Nhận và gửi bưu phẩm</li><li>Lấy hàng tại cửa hàng</li><li>Giao tài liệu, đồ dùng</li></ul></div>
+<div class="c"><div class="ic">🏠</div><h3>Alo Gia Đình</h3><div class="pr">80.000–150.000đ/lượt</div><ul><li>Nhận hàng hộ tại nhà</li><li>Kiểm tra nhà theo danh mục</li><li>Mua sắm cho người cao tuổi</li></ul></div>
+</div></div></section>
+
+<section><div class="w"><h2>Cách hoạt động</h2><p class="sub">4 bước đơn giản.</p><div class="g st">
+<div class="c"><h3>Gửi yêu cầu</h3><span class="mu">Điền form bên dưới hoặc nhắn Zalo/Facebook.</span></div>
+<div class="c"><h3>Nhận báo giá</h3><span class="mu">Alo liên hệ xác nhận và báo giá rõ ràng.</span></div>
+<div class="c"><h3>Phân công CTV</h3><span class="mu">Cộng tác viên có thẻ xác thực đến thực hiện.</span></div>
+<div class="c"><h3>Bàn giao & đánh giá</h3><span class="mu">Biên bản bàn giao, bạn đánh giá chất lượng.</span></div></div></div></section>
+
+<section id="goi"><div class="w"><h2>Gói thành viên</h2><p class="sub">Gói thử nghiệm, có giới hạn lượt, thời lượng và khu vực áp dụng.</p><div class="g">
+<div class="c"><h3>Alo Basic</h3><div class="big">99.000đ<small>/tháng</small></div><ul><li>Ưu tiên tiếp nhận đơn</li><li>Miễn phí tư vấn</li><li>Giảm 5% phí dịch vụ</li></ul></div>
+<div class="c hl"><span class="tag">Phổ biến</span><h3>Alo Plus</h3><div class="big">299.000đ<small>/tháng</small></div><ul><li>Ưu tiên đặt lịch</li><li>Giảm 10% phí dịch vụ</li><li>Miễn phí 1 lần nhận/gửi hàng trong phạm vi quy định</li></ul></div>
+<div class="c"><h3>Alo Family</h3><div class="big">499.000đ<small>/tháng</small></div><ul><li>Ưu tiên lịch hỗ trợ gia đình</li><li>Giảm 10% phí dịch vụ</li><li>Hỗ trợ theo lịch định kỳ</li></ul></div></div></div></section>
+
+<section id="tin"><div class="w"><h2>Vì sao tin tưởng Alo?</h2><p class="sub">Khác với giao hàng thông thường: Alo giải quyết trọn công việc cá nhân của bạn.</p><div class="g">
+<div class="c"><div class="ic">🪪</div><h3>Xác minh danh tính</h3><span class="mu">Mọi CTV có thẻ nhân viên và mã xác thực.</span></div>
+<div class="c"><div class="ic">📝</div><h3>Bàn giao rõ ràng</h3><span class="mu">Biên bản bàn giao tài sản, hợp đồng dịch vụ minh bạch.</span></div>
+<div class="c"><div class="ic">🔒</div><h3>Bảo mật thông tin</h3><span class="mu">CTV được đào tạo quy định bảo mật dữ liệu khách hàng.</span></div>
+<div class="c"><div class="ic">💬</div><h3>Khiếu nại & hoàn phí</h3><span class="mu">Quy trình xử lý sự cố và hoàn phí phù hợp.</span></div></div></div></section>
+
+<section id="dat"><div class="w"><h2>Đặt dịch vụ</h2><p class="sub">Điền thông tin, Alo sẽ liên hệ báo giá chính thức trong thời gian sớm nhất.</p>
+<div class="c"><form id="fm">
+<label>Họ và tên<input name="name" required></label>
+<label>Số điện thoại / Zalo<input name="phone" required inputmode="tel"></label>
+<label>Nhóm dịch vụ<select name="svc" id="svc"></select></label>
+<label>Đối tượng khách hàng<select name="seg"><option>Nhân viên văn phòng</option><option>Người kinh doanh</option><option>Gia đình bận rộn</option><option>Người cao tuổi</option><option>Sinh viên</option></select></label>
+<label>Ngày thực hiện<input type="date" name="date" id="date" required></label>
+<label>Khung giờ<select name="time"><option>Sáng (7–11h)</option><option>Trưa (11–14h)</option><option>Chiều (14–18h)</option><option>Tối (18–21h)</option></select></label>
+<label>Thời lượng / số lượt<input type="number" name="qty" id="qty" min="1" max="12" value="1"></label>
+<label>Gói thành viên<select name="plan" id="plan"><option value="0">Không có</option><option value="5">Alo Basic (-5%)</option><option value="10">Alo Plus (-10%)</option><option value="10">Alo Family (-10%)</option></select></label>
+<label class="f">Địa chỉ / khu vực (Huế)<input name="addr" required placeholder="VD: Chung cư ..., đường ..."></label>
+<label class="f">Mô tả công việc<textarea name="note" rows="3" required placeholder="Bạn cần Alo làm gì?"></textarea></label>
+<label>Liên hệ qua<select name="ch"><option>Zalo</option><option>Facebook</option><option>Điện thoại</option></select></label>
+<div class="est" id="est"></div>
+<div class="f"><button class="btn" type="submit">Gửi yêu cầu</button><div class="msg" id="msg"></div></div>
+</form></div></div></section>
+
+<section id="adm"><div class="w"><h2>🔐 Bảng quản trị chủ doanh nghiệp</h2><p class="sub" id="admsub"></p>
+<div class="tabs"><button class="btn on" data-t="o">Đơn hàng</button><button class="btn" data-t="f">Kế hoạch tài chính</button></div>
+<div id="t-o"><div class="g" id="stats" style="margin-bottom:16px"></div>
+<div style="display:flex;gap:8px;margin-bottom:10px;flex-wrap:wrap"><select id="flt" style="max-width:200px"><option value="">Tất cả trạng thái</option></select><input id="q" placeholder="Tìm tên, SĐT, địa chỉ…" style="max-width:260px"><button class="btn o s" id="csv">⬇ Xuất CSV</button></div>
+<div class="tw"><table><thead><tr><th>Khách</th><th>Dịch vụ</th><th>Lịch</th><th>Chi tiết</th><th>Tạm tính</th><th>Trạng thái</th><th></th></tr></thead><tbody id="rows"></tbody></table></div><p class="mu" id="empty">Chưa có đơn hàng nào.</p></div>
+<div id="t-f" style="display:none"><div class="c"><h3>Phân bổ vốn 50 triệu đồng</h3><div class="bar" id="bar"></div><div class="lg" id="lg"></div></div>
+<div class="g" style="margin-top:14px"><div class="c"><h3>Kịch bản doanh thu/tháng</h3><p>Thận trọng (4 đơn/ngày): <b>7,8 triệu</b><br>Cơ sở (8 đơn/ngày): <b>15,6 triệu</b><br>Tích cực (12 đơn/ngày): <b>23,4 triệu</b></p><span class="mu">Giả định 75.000đ/đơn, 26 ngày/tháng.</span></div>
+<div class="c"><h3>Lợi nhuận kịch bản cơ sở</h3><p>Doanh thu 15,6tr − chi phí 12,6tr (CTV 50%, marketing 2tr, vận hành 1,5tr, công nghệ 0,8tr, phát sinh 0,5tr) = <b class="pr">≈ 3 triệu/tháng</b></p><span class="mu">Chưa tính thuế, khấu hao. Không phải cam kết lợi nhuận.</span></div></div></div>
+</div></section>
+
+<footer><div class="w"><b>Alo Việc Vặt</b> – Bạn bận việc lớn, để Alo lo việc nhỏ!<br>Tiết kiệm thời gian – Tối ưu cuộc sống – Kết nối sự tiện lợi.<br>Phạm vi thử nghiệm: TP. Huế • Dịch vụ tuân thủ quy định pháp luật và giới hạn trách nhiệm đã thỏa thuận.</div></footer>
+
+<script>
+const $=s=>document.querySelector(s),SV={"Alo Hỗ Trợ – Việc hành chính":[60000,100000,"giờ"],"Alo Mua Sắm – Mua hộ, chuẩn bị quà":[30000,80000,"lượt"],"Alo Giao Nhận – Giao nhận tận nơi":[25000,60000,"lượt"],"Alo Gia Đình – Hỗ trợ tại nhà":[80000,150000,"lượt"]};
+const ST=["Mới","Đã báo giá","Đã phân công","Đang thực hiện","Hoàn thành","Đã hủy"];
+const fmt=n=>Math.round(n).toLocaleString("vi-VN")+"đ";
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+$("#svc").innerHTML=Object.keys(SV).map(k=>`<option>${k}</option>`).join("");
+$("#flt").insertAdjacentHTML("beforeend",ST.map(s=>`<option>${s}</option>`).join(""));
+$("#date").min=new Date().toISOString().slice(0,10);
+function est(){const [a,b]=SV[$("#svc").value],q=+$("#qty").value||1,d=1-(+$("#plan").value)/100;$("#est").textContent=`Tạm tính: ${fmt(a*q*d)} – ${fmt(b*q*d)} (chưa gồm hàng hóa, lệ phí, vận chuyển)`;return[a*q*d,b*q*d]}
+["#svc","#qty","#plan"].forEach(s=>$(s).addEventListener("input",est));est();
+
+let db=null,orders=[],isAdmin=false,local=false;
+function lget(){try{return JSON.parse(localStorage.getItem("alo_orders")||"[]")}catch(e){return[]}}
+function lset(a){try{localStorage.setItem("alo_orders",JSON.stringify(a))}catch(e){}}
+async function init(){
+ try{if(window.claude){db=await claude.use("db");const u=await claude.use("user");isAdmin=!!(u&&await u.isOwner())||!!(u&&await u.canEdit())}}catch(e){db=null}
+ if(!db){local=true;isAdmin=true;orders=lget()}
+ if(isAdmin){$("#admLink").style.display="";$("#admsub").textContent=local?"Chế độ xem thử: dữ liệu chỉ lưu trên trình duyệt này. Mở trang qua claude.ai (đã đăng nhập) để nhận đơn thật từ khách.":"Chỉ chủ trang mới thấy khu vực này. Đơn mới từ khách hàng cập nhật theo thời gian thực.";
+  if(db){try{db.collection("orders").onSnapshot(s=>{orders=s.docs.map(d=>({id:d.id,...d.data()})).sort((a,b)=>b.createdAt-a.createdAt);render()},e=>{});db.collection("inbox").onSnapshot(s=>{s.docs.forEach(d=>{((d.data()||{}).items||[]).forEach(it=>{if(!orders.some(o=>o.id===it.id))db.collection("orders").doc(it.id).set(it).catch(()=>{})})})},e=>{})}catch(e){}}
+  render()}
+ route()}
+function route(){const on=location.hash==="#admin"&&isAdmin;$("#adm").style.display=on?"block":"none";if(on)$("#adm").scrollIntoView()}
+addEventListener("hashchange",route);
+
+$("#fm").addEventListener("submit",async e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target)),[lo,hi]=est();
+ const o={...f,qty:+f.qty,estLow:Math.round(lo),estHigh:Math.round(hi),status:"Mới",createdAt:Date.now()};delete o.plan;o.planPct=+f.plan;
+ const m=$("#msg");m.style.display="block";
+ try{if(db){const u=await claude.use("user"),uid=await u.id(),ref=db.collection("inbox").doc(uid);o.id=uid+"_"+o.createdAt;let items=[];try{const sn=await ref.get();items=(sn.data()||{}).items||[]}catch(x){}items.push(o);await ref.set({items})}else{const a=lget();a.unshift({id:"L"+Date.now(),...o});lset(a);orders=a;render()}
+  m.textContent=`✅ Cảm ơn ${f.name}! Alo đã nhận yêu cầu và sẽ liên hệ qua ${f.ch} để báo giá.`;e.target.reset();est()}
+ catch(err){m.textContent="❌ Chưa gửi được yêu cầu. Vui lòng nhắn Zalo/Facebook của Alo hoặc thử lại."}});
+
+async function setStatus(id,s){if(db)try{await db.collection("orders").doc(id).update({status:s})}catch(e){}else{const a=lget();const x=a.find(o=>o.id===id);if(x)x.status=s;lset(a);orders=a;render()}}
+async function del(id){if(!confirm("Xóa đơn này?"))return;if(db)try{await db.collection("orders").doc(id).delete()}catch(e){}else{orders=lget().filter(o=>o.id!==id);lset(orders);render()}}
+function view(){const q=$("#q").value.toLowerCase(),s=$("#flt").value;return orders.filter(o=>(!s||o.status===s)&&(!q||[o.name,o.phone,o.addr,o.note].join(" ").toLowerCase().includes(q)))}
+function render(){if(!isAdmin)return;const done=orders.filter(o=>o.status==="Hoàn thành"),rev=done.reduce((t,o)=>t+(o.estLow+o.estHigh)/2,0);
+ const S=[["Tổng đơn",orders.length],["Đơn mới",orders.filter(o=>o.status==="Mới").length],["Hoàn thành",done.length],["Doanh thu ước tính (đơn hoàn thành)",fmt(rev)]];
+ $("#stats").innerHTML=S.map(([a,b])=>`<div class="c"><div class="stat">${esc(b)}</div><div class="mu">${a}</div></div>`).join("");
+ const v=view();$("#empty").style.display=v.length?"none":"block";
+ $("#rows").innerHTML=v.map(o=>`<tr><td><b>${esc(o.name)}</b><br>${esc(o.phone)}<br><span class="mu">${esc(o.ch)} • ${esc(o.seg)}</span></td><td>${esc(o.svc)}<br><span class="mu">SL: ${o.qty}${o.planPct?" • giảm "+o.planPct+"%":""}</span></td><td>${esc(o.date)}<br>${esc(o.time)}<br><span class="mu">${new Date(o.createdAt).toLocaleString("vi-VN")}</span></td><td>${esc(o.addr)}<br><span class="mu">${esc(o.note)}</span></td><td>${fmt(o.estLow)}–<br>${fmt(o.estHigh)}</td><td><select data-id="${esc(o.id)}" class="ss">${ST.map(s=>`<option${s===o.status?" selected":""}>${s}</option>`).join("")}</select></td><td><button class="btn o s dl" data-id="${esc(o.id)}">Xóa</button></td></tr>`).join("");
+ document.querySelectorAll(".ss").forEach(e=>e.onchange=()=>setStatus(e.dataset.id,e.value));document.querySelectorAll(".dl").forEach(e=>e.onclick=()=>del(e.dataset.id))}
+$("#flt").onchange=$("#q").oninput=render;
+document.querySelectorAll(".tabs .btn").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tabs .btn").forEach(x=>x.classList.toggle("on",x===b));$("#t-o").style.display=b.dataset.t==="o"?"":"none";$("#t-f").style.display=b.dataset.t==="f"?"":"none"});
+$("#csv").onclick=async()=>{const h=["Tên","SĐT","Dịch vụ","Ngày","Giờ","Địa chỉ","Mô tả","Tạm tính thấp","Tạm tính cao","Trạng thái"],r=view().map(o=>[o.name,o.phone,o.svc,o.date,o.time,o.addr,o.note,o.estLow,o.estHigh,o.status].map(x=>'"'+String(x).replace(/"/g,'""')+'"').join(","));
+ try{const d=await claude.use("downloads");await d.save({filename:"don-hang-alo.csv",data:"\ufeff"+[h.join(","),...r].join("\n")})}catch(e){alert("Không thể tải file trong môi trường này.")}};
+const CAP=[["Marketing",10,"#e8590c"],["Công nghệ",7,"#1c7ed6"],["Thiết bị, thương hiệu",5,"#9c36b5"],["Tuyển dụng, đào tạo",4,"#f08c00"],["Vận hành",7,"#2f9e44"],["Pháp lý, an toàn",3,"#868e96"],["Dự phòng",7,"#e03131"],["Vốn lưu động",7,"#0ca678"]];
+$("#bar").innerHTML=CAP.map(c=>`<i style="width:${c[1]*2}%;background:${c[2]}" title="${c[0]}"></i>`).join("");
+$("#lg").innerHTML=CAP.map(c=>`<span><b style="background:${c[2]}"></b>${c[0]}: ${c[1]}tr (${c[1]*2}%)</span>`).join("");
+init();
+</script></body></html>
